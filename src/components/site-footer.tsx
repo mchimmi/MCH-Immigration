@@ -81,12 +81,18 @@ export async function SiteFooter() {
             {site.legal.entity} · NIP {site.legal.nip} · REGON{" "}
             {site.legal.regon}
           </p>
-          <div className="flex gap-5">
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link
               href="/polityka-prywatnosci"
               className="underline-offset-4 hover:underline"
             >
               {t("privacyLink")}
+            </Link>
+            <Link
+              href="/polityka-cookies"
+              className="underline-offset-4 hover:underline"
+            >
+              {t("cookiePolicyLink")}
             </Link>
             <CookieSettingsButton label={t("cookieSettings")} />
           </div>

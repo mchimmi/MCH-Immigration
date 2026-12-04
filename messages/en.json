@@ -34,7 +34,7 @@
     "intro": "Pick a time below and we'll confirm the details by email.",
     "payment": {
       "heading": "Consultation fee",
-      "body": "Each 30-minute consultation costs 120 zł. Payment is due after booking — if it has not been received 30 minutes before the meeting starts, the meeting will be cancelled automatically."
+      "body": "Each 30-minute consultation costs 100 zł. Payment is due after booking — if it has not been received 30 minutes before the meeting starts, the meeting will be cancelled automatically."
     },
     "iframeTitle": "Appointment scheduling calendar",
     "consent": {
@@ -416,12 +416,89 @@
     },
     "servicesHeading": "What we handle",
     "privacyLink": "Privacy policy",
+    "cookiePolicyLink": "Cookie policy",
     "cookieSettings": "Cookie settings"
+  },
+  "cookiePolicy": {
+    "metaTitle": "Cookie policy",
+    "metaDescription": "Which cookies the MCH Immigration website uses, why, and how to change your choice.",
+    "title": "Cookie policy",
+    "updated": "Last updated: 4 December 2026",
+    "intro": "This policy explains which cookies our website uses, what they are for, and how you can accept, decline or withdraw your consent.",
+    "glance": {
+      "heading": "At a glance",
+      "items": [
+        "We set only two cookies of our own, and both are needed for the site to work.",
+        "Google's booking calendar sets its own cookies — it loads only if you agree.",
+        "We do not use advertising, analytics or tracking cookies.",
+        "You can change your choice at any time with “Cookie settings” at the bottom of every page."
+      ]
+    },
+    "what": {
+      "heading": "What are cookies?",
+      "paragraphs": [
+        "Cookies are small text files that a website stores in your browser. They let the site remember things between pages and visits — for example, which language you chose.",
+        "Cookies set by the website you are visiting are called first-party cookies. Cookies set by another company whose content appears on the page — such as an embedded calendar — are called third-party cookies."
+      ]
+    },
+    "uses": {
+      "heading": "What do we use cookies and similar technologies for?",
+      "paragraphs": [
+        "We use them only for three things:"
+      ],
+      "items": [
+        "Making the site work — remembering your language and your cookie choices.",
+        "Protecting the contact form from spam — when spam protection is switched on, the form runs a short Cloudflare Turnstile check that reads technical information about your browser to tell people from bots. It is used for nothing else.",
+        "Showing the Google booking calendar on the appointment page — only if you agree to embedded content."
+      ]
+    },
+    "advertising": {
+      "heading": "Do we use cookies for advertising or analytics?",
+      "paragraphs": [
+        "No. We do not use advertising, analytics or social-media tracking cookies. We do not show ads, build profiles of visitors or share data with advertisers.",
+        "If that ever changes, we will ask for your consent first and update this policy."
+      ]
+    },
+    "types": {
+      "heading": "What types of cookies do we use?",
+      "intro": "We use two kinds of cookies:",
+      "alwaysOn": "Always active",
+      "withConsent": "Only with your consent",
+      "necessary": {
+        "title": "Strictly necessary",
+        "body": "Needed for the website to work — for example, to remember your language and your cookie choices. They are set by our own website, are never used to track you, and cannot be switched off."
+      },
+      "embedded": {
+        "title": "Embedded content",
+        "body": "Our appointment page can show Google's booking calendar. Google sets its own cookies when the calendar loads, so it loads only if you agree."
+      }
+    },
+    "manage": {
+      "heading": "How to decline or change your cookie choices",
+      "paragraphs": [
+        "When you first visit, our banner lets you accept or reject embedded content with equally visible buttons. Nothing optional loads until you choose to allow it.",
+        "You can change or withdraw your choice at any time with the button below or the “Cookie settings” link at the bottom of every page. Withdrawing consent does not affect anything that happened before you withdrew it.",
+        "If you withdraw consent, the calendar stops loading, but cookies Google has already set stay in your browser until they expire or you delete them.",
+        "If you decline embedded content, you can still book a consultation by opening our calendar on Google's website, or by phone or email."
+      ],
+      "settingsButton": "Change cookie settings",
+      "browsersHeading": "Browser settings",
+      "browsersIntro": "You can also block or delete cookies in your browser. Blocking strictly necessary cookies may stop parts of the site from working, such as remembering your language. Guides for popular browsers:"
+    },
+    "contact": {
+      "heading": "Contact us",
+      "body": "If you have questions about cookies or how we use your data, write to {email} or to {entity}, {street}, {postcode} {city}.",
+      "privacyLink": "Read our privacy policy"
+    },
+    "changes": {
+      "heading": "Changes to this policy",
+      "body": "We will update this policy whenever the cookies on our site change — for example, if we add a new provider. If we add a new kind of optional cookie, we will ask for your consent again. The date of the latest version is shown at the top of this page."
+    }
   },
   "privacy": {
     "title": "Privacy and cookie policy",
     "metaDescription": "How MCH Immigration Law Firm processes personal data and uses cookies, in line with the GDPR.",
-    "updated": "Last updated: 21 October 2026",
+    "updated": "Last updated: 4 December 2026",
     "intro": "This policy explains how we collect and use personal data when you visit this website, contact us or use our services, and how we use cookies. It is provided under Articles 13 and 14 of the General Data Protection Regulation (EU) 2016/679 (GDPR).",
     "administrator": {
       "heading": "Data controller",
@@ -524,44 +601,9 @@
     "cookies": {
       "heading": "Cookies",
       "paragraphs": [
-        "Cookies are small text files that a website stores on your device. We use them in line with Article 5(3) of the ePrivacy Directive (2002/58/EC), as implemented in Polish law, and the GDPR.",
-        "Strictly necessary cookies are needed for the site to work and do not require consent. Any other cookies are used only after you agree to them in the cookie banner. You can change or withdraw your choice at any time using the “Cookie settings” link at the bottom of every page, or delete cookies in your browser settings."
+        "Our website uses a small number of cookies. The cookie policy lists each of them, explains what they do and how to change your choice."
       ],
-      "table": {
-        "name": "Cookie",
-        "provider": "Provider",
-        "purpose": "Purpose",
-        "duration": "Duration",
-        "category": "Category"
-      },
-      "rows": [
-        {
-          "name": "NEXT_LOCALE",
-          "provider": "This website",
-          "purpose": "Remembers the language you chose.",
-          "duration": "Session",
-          "category": "Strictly necessary"
-        },
-        {
-          "name": "mch_consent",
-          "provider": "This website",
-          "purpose": "Stores your cookie choices so we don't ask again on every page.",
-          "duration": "6 months",
-          "category": "Strictly necessary"
-        },
-        {
-          "name": "NID, SID, __Secure-* and others",
-          "provider": "Google",
-          "purpose": "Set by Google when the booking calendar is shown on the appointment page, e.g. for security and to remember preferences.",
-          "duration": "Up to 2 years",
-          "category": "Embedded content (with consent)"
-        }
-      ],
-      "after": [
-        "We do not use analytics or advertising cookies. If we ever introduce them, we will ask for your consent first and update this policy.",
-        "If you decline embedded content, you can still book a consultation by opening our calendar directly on Google's website, or by contacting us by phone or email."
-      ],
-      "settingsButton": "Change cookie settings"
+      "link": "Read the cookie policy"
     },
     "changes": {
       "heading": "Changes to this policy",
@@ -576,7 +618,7 @@
   "cookies": {
     "title": "We value your privacy",
     "body": "We use strictly necessary cookies to make this site work. With your consent, we also load embedded content from Google (our booking calendar), which sets its own cookies. You can change your choice at any time.",
-    "policyLink": "Privacy and cookie policy",
+    "policyLink": "Cookie policy",
     "acceptAll": "Accept all",
     "rejectAll": "Reject all",
     "customize": "Customize",

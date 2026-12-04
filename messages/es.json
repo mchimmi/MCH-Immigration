@@ -34,7 +34,7 @@
     "intro": "Elija un horario a continuación y le confirmaremos los detalles por correo electrónico.",
     "payment": {
       "heading": "Precio de la consulta",
-      "body": "Cada consulta de 30 minutos cuesta 120 zł. El pago se realiza después de la reserva; si no se ha recibido 30 minutos antes del inicio de la reunión, la reunión se cancelará automáticamente."
+      "body": "Cada consulta de 30 minutos cuesta 100 zł. El pago se realiza después de la reserva; si no se ha recibido 30 minutos antes del inicio de la reunión, la reunión se cancelará automáticamente."
     },
     "iframeTitle": "Calendario de reserva de citas",
     "consent": {
@@ -416,12 +416,13 @@
     },
     "servicesHeading": "Qué gestionamos",
     "privacyLink": "Política de privacidad",
+    "cookiePolicyLink": "Política de cookies",
     "cookieSettings": "Configuración de cookies"
   },
   "cookies": {
     "title": "Valoramos su privacidad",
     "body": "Usamos cookies estrictamente necesarias para que este sitio funcione. Con su consentimiento, también cargamos contenido integrado de Google (nuestro calendario de reservas), que instala sus propias cookies. Puede cambiar su elección en cualquier momento.",
-    "policyLink": "Política de privacidad y cookies",
+    "policyLink": "Política de cookies",
     "acceptAll": "Aceptar todas",
     "rejectAll": "Rechazar todas",
     "customize": "Personalizar",
@@ -432,10 +433,86 @@
     "externalTitle": "Contenido integrado",
     "externalBody": "Muestra el widget de reservas de Google Calendar en la página de citas. Google puede instalar cookies y tratar su dirección IP."
   },
+  "cookiePolicy": {
+    "metaTitle": "Política de cookies",
+    "metaDescription": "Qué cookies utiliza el sitio web de MCH Immigration, para qué y cómo cambiar tu elección.",
+    "title": "Política de cookies",
+    "updated": "Última actualización: 4 de diciembre de 2026",
+    "intro": "Esta política explica qué cookies utiliza nuestro sitio web, para qué sirven y cómo puedes aceptarlas, rechazarlas o retirar tu consentimiento.",
+    "glance": {
+      "heading": "En resumen",
+      "items": [
+        "Solo instalamos dos cookies propias, y ambas son necesarias para que el sitio funcione.",
+        "El calendario de reservas de Google instala sus propias cookies — solo se carga si lo aceptas.",
+        "No utilizamos cookies publicitarias, analíticas ni de seguimiento.",
+        "Puedes cambiar tu elección en cualquier momento desde «Configuración de cookies», al pie de cada página."
+      ]
+    },
+    "what": {
+      "heading": "¿Qué son las cookies?",
+      "paragraphs": [
+        "Las cookies son pequeños archivos de texto que un sitio web guarda en tu navegador. Permiten al sitio recordar información entre páginas y visitas — por ejemplo, el idioma que elegiste.",
+        "Las cookies que instala el propio sitio que visitas se llaman cookies propias. Las que instala otra empresa cuyo contenido aparece en la página — como un calendario integrado — se llaman cookies de terceros."
+      ]
+    },
+    "uses": {
+      "heading": "¿Para qué usamos cookies y tecnologías similares?",
+      "paragraphs": [
+        "Solo las usamos para tres cosas:"
+      ],
+      "items": [
+        "Que el sitio funcione — recordar tu idioma y tus preferencias de cookies.",
+        "Proteger el formulario de contacto contra el spam — cuando la protección está activada, el formulario realiza una breve comprobación de Cloudflare Turnstile que lee información técnica de tu navegador para distinguir personas de bots. No se usa para nada más.",
+        "Mostrar el calendario de reservas de Google en la página de citas — solo si aceptas el contenido integrado."
+      ]
+    },
+    "advertising": {
+      "heading": "¿Usamos cookies para publicidad o analítica?",
+      "paragraphs": [
+        "No. No utilizamos cookies publicitarias, analíticas ni de seguimiento de redes sociales. No mostramos anuncios, no elaboramos perfiles de los visitantes ni compartimos datos con anunciantes.",
+        "Si esto cambia algún día, primero te pediremos tu consentimiento y actualizaremos esta política."
+      ]
+    },
+    "types": {
+      "heading": "¿Qué tipos de cookies utilizamos?",
+      "intro": "Usamos dos tipos de cookies:",
+      "alwaysOn": "Siempre activas",
+      "withConsent": "Solo con tu consentimiento",
+      "necessary": {
+        "title": "Estrictamente necesarias",
+        "body": "Necesarias para que el sitio funcione — por ejemplo, para recordar tu idioma y tus preferencias de cookies. Las instala nuestro propio sitio, nunca se usan para rastrearte y no se pueden desactivar."
+      },
+      "embedded": {
+        "title": "Contenido integrado",
+        "body": "Nuestra página de citas puede mostrar el calendario de reservas de Google. Al cargarse, Google instala sus propias cookies, por eso el calendario solo se carga si lo aceptas."
+      }
+    },
+    "manage": {
+      "heading": "Cómo rechazar o cambiar tus preferencias de cookies",
+      "paragraphs": [
+        "En tu primera visita, el banner te permite aceptar o rechazar el contenido integrado con botones igual de visibles. No se carga nada opcional hasta que lo permitas.",
+        "Puedes cambiar o retirar tu elección en cualquier momento con el botón de abajo o con el enlace «Configuración de cookies» al pie de cada página. Retirar el consentimiento no afecta a lo ocurrido antes de retirarlo.",
+        "Si retiras el consentimiento, el calendario deja de cargarse, pero las cookies que Google ya haya instalado permanecen en tu navegador hasta que caduquen o las elimines.",
+        "Si rechazas el contenido integrado, puedes seguir reservando una consulta abriendo nuestro calendario en el sitio web de Google, por teléfono o por correo electrónico."
+      ],
+      "settingsButton": "Cambiar la configuración de cookies",
+      "browsersHeading": "Configuración del navegador",
+      "browsersIntro": "También puedes bloquear o eliminar cookies en tu navegador. Bloquear las cookies estrictamente necesarias puede impedir que partes del sitio funcionen, como recordar tu idioma. Guías para los navegadores más comunes:"
+    },
+    "contact": {
+      "heading": "Contacto",
+      "body": "Si tienes preguntas sobre las cookies o sobre cómo usamos tus datos, escribe a {email} o a {entity}, {street}, {postcode} {city}.",
+      "privacyLink": "Leer nuestra política de privacidad"
+    },
+    "changes": {
+      "heading": "Cambios en esta política",
+      "body": "Actualizaremos esta política siempre que cambien las cookies de nuestro sitio — por ejemplo, si añadimos un nuevo proveedor. Si añadimos un nuevo tipo de cookie opcional, volveremos a pedirte el consentimiento. La fecha de la última versión aparece al principio de esta página."
+    }
+  },
   "privacy": {
     "title": "Política de privacidad y cookies",
     "metaDescription": "Cómo MCH Despacho de Inmigración trata los datos personales y utiliza cookies, de conformidad con el RGPD.",
-    "updated": "Última actualización: 21 de octubre de 2026",
+    "updated": "Última actualización: 4 de diciembre de 2026",
     "intro": "Esta política explica cómo recogemos y utilizamos datos personales cuando visita este sitio web, se pone en contacto con nosotros o utiliza nuestros servicios, y cómo utilizamos las cookies. Se facilita en virtud de los artículos 13 y 14 del Reglamento General de Protección de Datos (UE) 2016/679 (RGPD).",
     "administrator": {
       "heading": "Responsable del tratamiento",
@@ -524,44 +601,9 @@
     "cookies": {
       "heading": "Cookies",
       "paragraphs": [
-        "Las cookies son pequeños archivos de texto que un sitio web guarda en su dispositivo. Las utilizamos de conformidad con el artículo 5.3 de la Directiva sobre la privacidad y las comunicaciones electrónicas (2002/58/CE), tal como se ha incorporado al derecho polaco, y con el RGPD.",
-        "Las cookies estrictamente necesarias son imprescindibles para el funcionamiento del sitio y no requieren consentimiento. Cualquier otra cookie se utiliza solo después de que la acepte en el banner de cookies. Puede cambiar o retirar su elección en cualquier momento mediante el enlace «Configuración de cookies» al pie de cada página, o eliminar las cookies en la configuración de su navegador."
+        "Nuestro sitio web utiliza pocas cookies. La política de cookies enumera cada una, explica para qué sirve y cómo cambiar tu elección."
       ],
-      "table": {
-        "name": "Cookie",
-        "provider": "Proveedor",
-        "purpose": "Finalidad",
-        "duration": "Duración",
-        "category": "Categoría"
-      },
-      "rows": [
-        {
-          "name": "NEXT_LOCALE",
-          "provider": "Este sitio web",
-          "purpose": "Recuerda el idioma que ha elegido.",
-          "duration": "Sesión",
-          "category": "Estrictamente necesaria"
-        },
-        {
-          "name": "mch_consent",
-          "provider": "Este sitio web",
-          "purpose": "Guarda su elección sobre cookies para no volver a preguntarle en cada página.",
-          "duration": "6 meses",
-          "category": "Estrictamente necesaria"
-        },
-        {
-          "name": "NID, SID, __Secure-* y otras",
-          "provider": "Google",
-          "purpose": "Las instala Google cuando se muestra el calendario de reservas en la página de citas, por ejemplo por seguridad y para recordar preferencias.",
-          "duration": "Hasta 2 años",
-          "category": "Contenido integrado (con consentimiento)"
-        }
-      ],
-      "after": [
-        "No utilizamos cookies analíticas ni publicitarias. Si alguna vez las introducimos, primero le pediremos su consentimiento y actualizaremos esta política.",
-        "Si rechaza el contenido integrado, puede reservar una consulta abriendo nuestro calendario directamente en el sitio web de Google, o contactarnos por teléfono o correo electrónico."
-      ],
-      "settingsButton": "Cambiar la configuración de cookies"
+      "link": "Leer la política de cookies"
     },
     "changes": {
       "heading": "Cambios en esta política",

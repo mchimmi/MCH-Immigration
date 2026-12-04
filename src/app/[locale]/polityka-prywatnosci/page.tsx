@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { site } from "@/content/site";
-import { CookieSettingsButton } from "@/components/cookie-banner";
+import { Link } from "@/i18n/navigation";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -10,14 +10,6 @@ type Section = {
   heading: string;
   paragraphs?: string[];
   items?: string[];
-};
-
-type CookieRow = {
-  name: string;
-  provider: string;
-  purpose: string;
-  duration: string;
-  category: string;
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -37,7 +29,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  * The text follows the GDPR Art. 13 information duties and the ePrivacy
  * cookie rules, but the retention periods, the processor list (email
  * provider, accounting) and the legal form of the controller are the firm's
- * facts to confirm. Keep the cookie table in step with src/lib/consent.ts.
+ * facts to confirm. The cookie details live on the cookie policy page
+ * (polityka-cookies); this page only points to it.
  */
 export default async function PrivacyPage({ params }: Props) {
   const { locale } = await params;
@@ -46,8 +39,6 @@ export default async function PrivacyPage({ params }: Props) {
 
   const sections = t.raw("sections") as Section[];
   const cookieParagraphs = t.raw("cookies.paragraphs") as string[];
-  const cookieRows = t.raw("cookies.rows") as CookieRow[];
-  const cookieAfter = t.raw("cookies.after") as string[];
 
   return (
     <div className="mx-auto max-w-3xl px-5 pt-14">
@@ -82,42 +73,13 @@ export default async function PrivacyPage({ params }: Props) {
               {p}
             </p>
           ))}
-
-          <div className="mt-6 overflow-x-auto rounded-xl border border-rule">
-            <table className="w-full min-w-[36rem] text-left text-sm">
-              <thead className="bg-beige-pale text-ink">
-                <tr>
-                  <th className="px-4 py-3 font-medium">{t("cookies.table.name")}</th>
-                  <th className="px-4 py-3 font-medium">{t("cookies.table.provider")}</th>
-                  <th className="px-4 py-3 font-medium">{t("cookies.table.purpose")}</th>
-                  <th className="px-4 py-3 font-medium">{t("cookies.table.duration")}</th>
-                  <th className="px-4 py-3 font-medium">{t("cookies.table.category")}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-rule text-muted">
-                {cookieRows.map((row) => (
-                  <tr key={row.name} className="align-top">
-                    <td className="px-4 py-3 font-mono text-xs text-ink">{row.name}</td>
-                    <td className="px-4 py-3">{row.provider}</td>
-                    <td className="px-4 py-3">{row.purpose}</td>
-                    <td className="px-4 py-3">{row.duration}</td>
-                    <td className="px-4 py-3">{row.category}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          {cookieAfter.map((p) => (
-            <p key={p} className="mt-4 text-muted">
-              {p}
-            </p>
-          ))}
-
-          <p className="mt-6">
-            <span className="inline-block rounded-lg border border-burgundy px-5 py-2.5 text-sm font-medium text-burgundy hover:bg-beige-pale">
-              <CookieSettingsButton label={t("cookies.settingsButton")} />
-            </span>
+          <p className="mt-3">
+            <Link
+              href="/polityka-cookies"
+              className="text-burgundy underline underline-offset-4"
+            >
+              {t("cookies.link")}
+            </Link>
           </p>
         </section>
 
