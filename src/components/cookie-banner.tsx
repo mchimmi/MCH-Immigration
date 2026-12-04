@@ -58,7 +58,7 @@ export function CookieBanner() {
         <p className="mt-2 text-sm leading-relaxed text-muted">
           {t("body")}{" "}
           <Link
-            href="/polityka-prywatnosci#cookies"
+            href="/polityka-cookies"
             className="text-burgundy underline underline-offset-4"
           >
             {t("policyLink")}

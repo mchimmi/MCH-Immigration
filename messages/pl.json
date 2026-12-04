@@ -34,7 +34,7 @@
     "intro": "Wybierz termin poniżej, a potwierdzimy szczegóły e-mailem.",
     "payment": {
       "heading": "Opłata za konsultację",
-      "body": "Każda 30-minutowa konsultacja kosztuje 120 zł. Płatności należy dokonać po rezerwacji — jeśli nie wpłynie ona na 30 minut przed rozpoczęciem spotkania, spotkanie zostanie automatycznie anulowane."
+      "body": "Każda 30-minutowa konsultacja kosztuje 100 zł. Płatności należy dokonać po rezerwacji — jeśli nie wpłynie ona na 30 minut przed rozpoczęciem spotkania, spotkanie zostanie automatycznie anulowane."
     },
     "iframeTitle": "Kalendarz rezerwacji terminów",
     "consent": {
@@ -416,12 +416,89 @@
     },
     "servicesHeading": "Zakres pomocy",
     "privacyLink": "Polityka prywatności",
+    "cookiePolicyLink": "Polityka cookies",
     "cookieSettings": "Ustawienia cookies"
+  },
+  "cookiePolicy": {
+    "metaTitle": "Polityka cookies",
+    "metaDescription": "Jakich plików cookie używa strona MCH Immigration, w jakim celu i jak zmienić swój wybór.",
+    "title": "Polityka cookies",
+    "updated": "Ostatnia aktualizacja: 4 grudnia 2026 r.",
+    "intro": "Ta polityka wyjaśnia, jakich plików cookie używa nasza strona, do czego służą oraz jak możesz wyrazić zgodę, odmówić jej lub ją wycofać.",
+    "glance": {
+      "heading": "W skrócie",
+      "items": [
+        "Sami ustawiamy tylko dwa pliki cookie i oba są niezbędne do działania strony.",
+        "Kalendarz rezerwacji Google ustawia własne pliki cookie — ładuje się tylko za Twoją zgodą.",
+        "Nie używamy plików cookie reklamowych, analitycznych ani śledzących.",
+        "Swój wybór możesz zmienić w każdej chwili przez „Ustawienia cookies” na dole każdej strony."
+      ]
+    },
+    "what": {
+      "heading": "Czym są pliki cookie?",
+      "paragraphs": [
+        "Pliki cookie to małe pliki tekstowe, które strona internetowa zapisuje w Twojej przeglądarce. Pozwalają stronie zapamiętać informacje między podstronami i wizytami — na przykład wybrany język.",
+        "Pliki cookie ustawiane przez odwiedzaną stronę to pliki własne (first-party). Pliki ustawiane przez inną firmę, której treść jest osadzona na stronie — np. kalendarz — to pliki podmiotów trzecich (third-party)."
+      ]
+    },
+    "uses": {
+      "heading": "Do czego używamy plików cookie i podobnych technologii?",
+      "paragraphs": [
+        "Używamy ich wyłącznie w trzech celach:"
+      ],
+      "items": [
+        "Działanie strony — zapamiętanie języka i Twoich wyborów dotyczących cookies.",
+        "Ochrona formularza kontaktowego przed spamem — gdy ochrona jest włączona, formularz uruchamia krótką weryfikację Cloudflare Turnstile, która odczytuje techniczne informacje o przeglądarce, aby odróżnić ludzi od botów. Nie służy ona niczemu innemu.",
+        "Wyświetlanie kalendarza rezerwacji Google na stronie umawiania spotkań — tylko jeśli zgodzisz się na treści osadzone."
+      ]
+    },
+    "advertising": {
+      "heading": "Czy używamy cookies do reklamy lub analityki?",
+      "paragraphs": [
+        "Nie. Nie używamy plików cookie reklamowych, analitycznych ani śledzących mediów społecznościowych. Nie wyświetlamy reklam, nie profilujemy odwiedzających i nie przekazujemy danych reklamodawcom.",
+        "Jeśli to się kiedyś zmieni, najpierw poprosimy o Twoją zgodę i zaktualizujemy tę politykę."
+      ]
+    },
+    "types": {
+      "heading": "Jakich rodzajów plików cookie używamy?",
+      "intro": "Używamy dwóch rodzajów plików cookie:",
+      "alwaysOn": "Zawsze aktywne",
+      "withConsent": "Tylko za Twoją zgodą",
+      "necessary": {
+        "title": "Niezbędne",
+        "body": "Potrzebne do działania strony — np. do zapamiętania języka i Twoich wyborów dotyczących cookies. Ustawia je nasza strona, nigdy nie służą do śledzenia i nie można ich wyłączyć."
+      },
+      "embedded": {
+        "title": "Treści osadzone",
+        "body": "Na stronie umawiania spotkań może być wyświetlany kalendarz rezerwacji Google. Po jego załadowaniu Google ustawia własne pliki cookie, dlatego kalendarz ładuje się tylko za Twoją zgodą."
+      }
+    },
+    "manage": {
+      "heading": "Jak odmówić zgody lub zmienić wybór",
+      "paragraphs": [
+        "Przy pierwszej wizycie baner pozwala zaakceptować lub odrzucić treści osadzone za pomocą równie widocznych przycisków. Nic opcjonalnego nie ładuje się, dopóki na to nie zezwolisz.",
+        "Swój wybór możesz w każdej chwili zmienić lub wycofać przyciskiem poniżej albo linkiem „Ustawienia cookies” na dole każdej strony. Wycofanie zgody nie wpływa na zgodność z prawem działań sprzed jej wycofania.",
+        "Po wycofaniu zgody kalendarz przestaje się ładować, ale pliki cookie już ustawione przez Google pozostają w przeglądarce, dopóki nie wygasną lub ich nie usuniesz.",
+        "Jeśli nie zgodzisz się na treści osadzone, nadal możesz umówić konsultację, otwierając nasz kalendarz na stronie Google, telefonicznie lub e-mailowo."
+      ],
+      "settingsButton": "Zmień ustawienia cookies",
+      "browsersHeading": "Ustawienia przeglądarki",
+      "browsersIntro": "Pliki cookie możesz też blokować lub usuwać w przeglądarce. Zablokowanie plików niezbędnych może sprawić, że część strony przestanie działać, np. zapamiętywanie języka. Instrukcje dla popularnych przeglądarek:"
+    },
+    "contact": {
+      "heading": "Kontakt",
+      "body": "Jeśli masz pytania dotyczące plików cookie lub sposobu, w jaki wykorzystujemy Twoje dane, napisz na {email} lub na adres {entity}, {street}, {postcode} {city}.",
+      "privacyLink": "Przeczytaj politykę prywatności"
+    },
+    "changes": {
+      "heading": "Zmiany tej polityki",
+      "body": "Zaktualizujemy tę politykę za każdym razem, gdy zmienią się pliki cookie na naszej stronie — np. gdy dodamy nowego dostawcę. Jeśli dodamy nowy rodzaj opcjonalnych plików cookie, ponownie poprosimy o zgodę. Data ostatniej wersji jest podana na górze strony."
+    }
   },
   "privacy": {
     "title": "Polityka prywatności i cookies",
     "metaDescription": "Jak MCH Kancelaria Imigracyjna przetwarza dane osobowe i korzysta z plików cookie zgodnie z RODO.",
-    "updated": "Ostatnia aktualizacja: 21 października 2026 r.",
+    "updated": "Ostatnia aktualizacja: 4 grudnia 2026 r.",
     "intro": "Niniejsza polityka wyjaśnia, w jaki sposób zbieramy i wykorzystujemy dane osobowe, gdy odwiedzasz tę stronę, kontaktujesz się z nami lub korzystasz z naszych usług, a także jak używamy plików cookie. Informacje przekazujemy na podstawie art. 13 i 14 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).",
     "administrator": {
       "heading": "Administrator danych",
@@ -524,44 +601,9 @@
     "cookies": {
       "heading": "Pliki cookie",
       "paragraphs": [
-        "Pliki cookie to małe pliki tekstowe zapisywane przez stronę na twoim urządzeniu. Używamy ich zgodnie z art. 5 ust. 3 dyrektywy o prywatności i łączności elektronicznej (2002/58/WE), wdrożonym do polskiego prawa, oraz z RODO.",
-        "Niezbędne pliki cookie są potrzebne do działania strony i nie wymagają zgody. Wszystkie inne pliki cookie stosujemy dopiero po wyrażeniu zgody w banerze cookies. Swój wybór możesz w każdej chwili zmienić lub wycofać za pomocą linku „Ustawienia cookies” na dole każdej strony albo usunąć pliki cookie w ustawieniach przeglądarki."
+        "Nasza strona używa niewielu plików cookie. Polityka cookies wymienia każdy z nich, wyjaśnia, do czego służy, i jak zmienić swój wybór."
       ],
-      "table": {
-        "name": "Plik cookie",
-        "provider": "Dostawca",
-        "purpose": "Cel",
-        "duration": "Okres",
-        "category": "Kategoria"
-      },
-      "rows": [
-        {
-          "name": "NEXT_LOCALE",
-          "provider": "Ta strona",
-          "purpose": "Zapamiętuje wybrany język.",
-          "duration": "Sesja",
-          "category": "Niezbędne"
-        },
-        {
-          "name": "mch_consent",
-          "provider": "Ta strona",
-          "purpose": "Przechowuje twój wybór dotyczący cookies, abyśmy nie pytali ponownie na każdej stronie.",
-          "duration": "6 miesięcy",
-          "category": "Niezbędne"
-        },
-        {
-          "name": "NID, SID, __Secure-* i inne",
-          "provider": "Google",
-          "purpose": "Zapisywane przez Google, gdy na stronie rezerwacji wyświetlany jest kalendarz, np. w celach bezpieczeństwa i zapamiętania preferencji.",
-          "duration": "Do 2 lat",
-          "category": "Treści osadzone (za zgodą)"
-        }
-      ],
-      "after": [
-        "Nie używamy analitycznych ani reklamowych plików cookie. Jeśli kiedykolwiek je wprowadzimy, najpierw poprosimy o zgodę i zaktualizujemy tę politykę.",
-        "Jeśli nie zgodzisz się na treści osadzone, nadal możesz zarezerwować konsultację, otwierając nasz kalendarz bezpośrednio na stronie Google, lub skontaktować się z nami telefonicznie albo e-mailem."
-      ],
-      "settingsButton": "Zmień ustawienia cookies"
+      "link": "Przeczytaj politykę cookies"
     },
     "changes": {
       "heading": "Zmiany polityki",
@@ -576,7 +618,7 @@
   "cookies": {
     "title": "Szanujemy twoją prywatność",
     "body": "Używamy niezbędnych plików cookie, aby strona działała. Za twoją zgodą wczytujemy też osadzone treści Google (nasz kalendarz rezerwacji), które zapisują własne pliki cookie. Swój wybór możesz zmienić w każdej chwili.",
-    "policyLink": "Polityka prywatności i cookies",
+    "policyLink": "Polityka cookies",
     "acceptAll": "Akceptuj wszystkie",
     "rejectAll": "Odrzuć wszystkie",
     "customize": "Dostosuj",
